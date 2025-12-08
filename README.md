@@ -147,7 +147,7 @@ Because all entries were captured chronologically and duplicates appear only fro
 
 # **⚠️ Disclaimer**
 
-This project involves **research use of a jailbroken test device**.
+This project involves research use of a jailbroken test device.
 No instructions for jailbreaking or modifying system partitions are provided here.
 All work was performed on personally owned hardware, isolated from networks, and intended solely for academic research.
 
