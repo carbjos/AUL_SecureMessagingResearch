@@ -1,0 +1,2 @@
+/applicationLogs/Element/*.txt filter=lfs diff=lfs merge=lfs -text
+/applicationLogs/SimpleX/*.txt filter=lfs diff=lfs merge=lfs -text
